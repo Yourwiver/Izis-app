@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#173B68">
+<meta name="description" content="Izis — ton espace d'apprentissage, de réflexion et de progression personnelle.">
+<meta name="application-name" content="Izis">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<title>Izis — Académie personnelle</title>
+<style>
+:root{--bg:#f1f5fb;--paper:#fff;--ink:#172b45;--muted:#66788f;--line:#dce5f0;--green:#173B68;--mint:#e7eff9;--gold:#c5a45b;--red:#a84e45;--shadow:0 12px 34px rgba(23,59,104,.08)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+header{background:linear-gradient(130deg,#172b25,#315b48);color:white;padding:26px max(20px,calc((100% - 1080px)/2)) 24px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;align-items:center;gap:12px}.logo{width:44px;height:44px;border-radius:15px;background:#e7efe8;color:#173B68;display:grid;place-items:center;font-weight:900;font-size:22px}.brand h1{margin:0;font-size:25px;letter-spacing:.3px}.brand p{margin:0;color:#cbd9d0;font-size:12px}
+.date{font-size:13px;color:#d8e3dc}.hero{margin-top:25px;max-width:650px}.hero h2{font-size:clamp(23px,4vw,34px);line-height:1.12;margin:0 0 8px}.hero p{color:#d7e2da;margin:0}
+nav{display:flex;gap:8px;overflow:auto;padding:14px max(16px,calc((100% - 1080px)/2));background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+nav button{white-space:nowrap;border:0;background:transparent;color:var(--muted);padding:10px 14px;border-radius:10px;font-weight:650;cursor:pointer}nav button.active{background:var(--mint);color:var(--green)}
+main{max-width:1080px;margin:24px auto;padding:0 18px 50px}.view{display:none}.view.active{display:block}.grid{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}.card{background:var(--paper);border:1px solid var(--line);border-radius:17px;padding:19px;box-shadow:var(--shadow);margin-bottom:16px}.card h3{margin:0 0 5px;font-size:17px}.sub{color:var(--muted);font-size:13px;margin:0 0 16px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:16px}.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px}.stat b{font-size:24px;display:block;color:var(--green)}.stat span{font-size:12px;color:var(--muted)}
+label{display:block;font-size:13px;font-weight:650;margin:13px 0 6px}input,textarea,select{width:100%;border:1px solid #dce3dc;border-radius:10px;padding:11px 12px;background:#fff;color:var(--ink);font:inherit;outline:none}input:focus,textarea:focus,select:focus{border-color:#6f9a7d;box-shadow:0 0 0 3px #e6f0e9}textarea{min-height:88px;resize:vertical}button{font:inherit}.btn{border:0;border-radius:10px;background:var(--green);color:#fff;padding:11px 16px;font-weight:700;cursor:pointer}.btn.secondary{background:var(--mint);color:var(--green)}.btn.ghost{background:#f1f3ef;color:var(--ink)}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}.taskrow{display:flex;align-items:flex-start;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}.taskrow:last-child{border:0}.taskrow input{width:18px;height:18px;margin-top:3px;accent-color:var(--green)}.taskrow .tasktext{flex:1}.taskrow.done .tasktext{text-decoration:line-through;color:#8b9890}.small{font-size:12px;color:var(--muted)}.pill{display:inline-block;background:var(--mint);color:var(--green);font-size:11px;padding:3px 8px;border-radius:30px;font-weight:700}.empty{color:var(--muted);font-size:13px;padding:12px 0}.sectiontitle{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0 0 14px}.sectiontitle h2{font-size:22px;margin:0}.historyitem{border:1px solid var(--line);border-radius:12px;padding:13px;margin:10px 0;background:#fff}.historyitem strong{display:block}.historyitem p{margin:5px 0;color:var(--muted);font-size:13px;white-space:pre-wrap}.notice{background:#fff8e9;border:1px solid #f0dfb9;padding:12px;border-radius:12px;font-size:13px;color:#725a2e}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:15px}
+.barline{height:10px;background:#edf1ec;border-radius:20px;overflow:hidden}.barline span{display:block;height:100%;background:#4c8063;border-radius:20px}.habit{display:flex;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid var(--line)}.habit input{width:19px;height:19px;accent-color:var(--green)}.course{padding:13px;border:1px solid var(--line);border-radius:12px;margin:10px 0}.course h4{margin:0 0 5px}.coachbox{background:#f0f5f0;border:1px solid #dce9dd;border-radius:14px;padding:15px;white-space:pre-wrap;font-size:13px}.metric{display:grid;grid-template-columns:90px 1fr 40px;align-items:center;gap:9px;margin:12px 0;font-size:13px}.metric .barline{height:12px}.coursecard{border:1px solid var(--line);border-radius:13px;padding:14px;margin:12px 0;background:#fff}.coursecard summary{cursor:pointer;font-weight:750;display:flex;justify-content:space-between;gap:10px;align-items:center}.coursecard details{margin-top:10px}.levelblock{background:#f7f9f6;border-radius:10px;padding:11px;margin:9px 0}.levelblock h5{margin:0 0 7px;font-size:13px;color:var(--green)}.module{display:flex;gap:9px;align-items:flex-start;padding:7px 0;font-size:13px}.module input{width:17px;height:17px;flex:0 0 17px;margin:2px 0 0;accent-color:var(--green)}.courseprogress{font-size:12px;color:var(--muted);font-weight:600}.levelhint{font-size:12px;color:var(--muted);margin:5px 0 0}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(3,1fr)}main{margin-top:16px}.card{padding:16px}.date{display:none}}
+</style>
+</head>
+<body>
+<header>
+ <div class="top"><div class="brand"><div class="logo" aria-label="Logo Izis">I</div><div><h1>Izis</h1><p>Ton espace de progression personnelle</p></div></div><div class="date" id="todayLabel"></div></div>
+ <div class="hero"><h2>Deviens la personne que tu veux être.</h2><p>Un jour à la fois. Observe tes journées, tiens tes engagements et apprends de tes expériences.</p></div>
+</header>
+<nav>
+ <button class="active" data-tab="today">Aujourd’hui</button><button data-tab="plan">Mes tâches</button><button data-tab="review">Bilan du jour</button><button data-tab="growth">Progression</button><button data-tab="learn">Apprendre</button><button data-tab="coach">Mon coach IA</button><button data-tab="settings">Réglages</button><button data-tab="history">Historique</button>
+</nav>
+<main>
+<section class="view active" id="today">
+ <div class="sectiontitle"><h2>Ton tableau de bord</h2><span class="pill" id="datePill"></span></div>
+ <div class="stats">
+  <div class="stat"><b id="taskCount">0/0</b><span>Tâches terminées</span></div>
+  <div class="stat"><b id="moodCount">—</b><span>Humeur du jour</span></div>
+  <div class="stat"><b id="streakCount">0</b><span>Bilans enregistrés</span></div>
+ </div>
+ <div class="grid">
+  <div>
+   <div class="card"><h3>Mes priorités</h3><p class="sub">Les quelques choses qui comptent aujourd'hui.</p><div id="todayTasks" class="empty">Aucune tâche pour aujourd'hui. Ajoute-en dans « Mes tâches ».</div></div>
+   <div class="card"><h3>Un rappel pour aujourd'hui</h3><p>Tu n'as pas besoin de réussir parfaitement. Tu as besoin de faire un pas honnête dans la bonne direction.</p></div>
+  </div>
+  <div class="card"><h3>Petit point sur toi</h3><p class="sub">Prends quelques secondes pour identifier ton état.</p>
+   <label for="quickMood">Comment te sens-tu ?</label><select id="quickMood"><option value="">Choisir…</option><option>Très bien</option><option>Bien</option><option>Neutre</option><option>Stressé(e)</option><option>Triste</option><option>Frustré(e)</option><option>Fatigué(e)</option></select>
+   <label for="quickNote">Ce qui occupe mon esprit</label><textarea id="quickNote" placeholder="Une pensée, une préoccupation, une idée…"></textarea>
+   <div class="actions"><button class="btn" id="saveQuick">Enregistrer</button></div>
+  </div>
+ </div>
+</section>
+
+<section class="view" id="plan">
+ <div class="sectiontitle"><h2>Mes tâches</h2><span class="pill">Planifier sans se surcharger</span></div>
+ <div class="grid">
+  <div class="card"><h3>Ajouter une tâche</h3><p class="sub">Choisis une action claire et réalisable.</p>
+   <label for="taskInput">Que dois-tu faire ?</label><input id="taskInput" placeholder="Ex. : Étudier 15 minutes l'économie">
+   <label for="taskPriority">Priorité</label><select id="taskPriority"><option>Importante</option><option>Normale</option><option>Si j'ai le temps</option></select>
+   <div class="actions"><button class="btn" id="addTask">Ajouter à ma journée</button></div>
+  </div>
+  <div class="card"><h3>Ma liste du jour</h3><p class="sub">Coche chaque tâche lorsque tu l'as réellement terminée.</p><div id="taskList" class="empty">Tu n'as pas encore ajouté de tâche.</div>
+   <div class="actions"><button class="btn secondary" id="clearDone">Retirer les tâches terminées</button></div>
+  </div>
+ </div>
+</section>
+
+<section class="view" id="review">
+ <div class="sectiontitle"><h2>Mon bilan quotidien</h2><span class="pill">5 à 10 minutes</span></div>
+ <div class="notice">Sois honnête, pas dur avec toi-même. Le but est de comprendre ta journée et de choisir une amélioration concrète.</div>
+ <div class="grid" style="margin-top:16px">
+  <div class="card">
+   <h3>Faire le point</h3><p class="sub">Réponds avec sincérité, même en quelques phrases.</p>
+   <label for="mood">1. Quelle émotion a dominé ma journée ?</label><select id="mood"><option value="">Choisir…</option><option>Joie</option><option>Calme</option><option>Motivation</option><option>Stress</option><option>Tristesse</option><option>Colère</option><option>Frustration</option><option>Fatigue</option><option>Indifférence</option></select>
+   <label for="doneText">2. Qu'est-ce que j'ai accompli aujourd'hui ?</label><textarea id="doneText" placeholder="Même les petites victoires comptent."></textarea>
+   <label for="missedText">3. Qu'est-ce que je n'ai pas fait ? Pourquoi ?</label><textarea id="missedText" placeholder="Décris les faits, sans te juger."></textarea>
+   <label for="goodText">4. De quoi suis-je satisfait(e) aujourd'hui ?</label><textarea id="goodText"></textarea>
+   <label for="improveText">5. Qu'est-ce que je dois améliorer ?</label><textarea id="improveText" placeholder="Choisis un comportement précis."></textarea>
+   <label for="lessonText">6. Quelle leçon est-ce que je retiens ?</label><textarea id="lessonText"></textarea>
+   <label for="tomorrowText">7. Quelle est ma priorité pour demain ?</label><textarea id="tomorrowText" placeholder="Une action claire et réalisable."></textarea>
+   <div class="actions"><button class="btn" id="saveReview">Enregistrer mon bilan</button><button class="btn ghost" id="resetReview">Effacer le formulaire</button></div>
+  </div>
+  <div>
+   <div class="card"><h3>Mes tâches du jour</h3><p class="sub">Ton bilan peut s'appuyer sur ce que tu as réellement fait.</p><div id="reviewTasks" class="empty">Aucune tâche planifiée.</div></div>
+   <div class="card"><h3>Une règle importante</h3><p>Ne transforme pas un objectif manqué en jugement sur ta valeur. Demande-toi plutôt : « Qu'est-ce qui m'a empêché d'avancer et quel petit changement puis-je essayer demain ? »</p></div>
+  </div>
+ </div>
+</section>
+
+
+<section class="view" id="growth">
+ <div class="sectiontitle"><h2>Ma progression</h2><span class="pill">Mes efforts dans le temps</span></div>
+ <div class="stats"><div class="stat"><b id="weekReviews">0</b><span>Bilans cette semaine</span></div><div class="stat"><b id="monthReviews">0</b><span>Bilans ce mois</span></div><div class="stat"><b id="weekTasks">0%</b><span>Tâches terminées cette semaine</span></div></div>
+ <div class="grid"><div class="card"><h3>Mes habitudes de caractère</h3><p class="sub">Coche les efforts réellement réalisés aujourd’hui. Pas besoin d’être parfait.</p><div id="habitList"></div><p class="small" id="habitScore"></p></div>
+ <div class="card"><h3>Régularité des bilans</h3><p class="sub">Nombre de bilans enregistrés par jour, sur les sept derniers jours.</p><div id="weekChart"></div></div></div>
+ <div class="card"><h3>Mon bilan du mois</h3><p class="sub">Quelques indicateurs pour observer tes efforts, pas pour te juger.</p><div id="monthSummary"></div></div>
+</section>
+<section class="view" id="learn">
+ <div class="sectiontitle"><h2>Mon espace d'apprentissage</h2><span class="pill">Débutant → Intermédiaire → Avancé</span></div>
+ <p class="sub">Chaque matière est organisée en niveaux progressifs. Ouvre une matière et coche chaque module quand tu le maîtrises. Le roumain suit le cadre A1 à C2, du grand débutant à la maîtrise avancée.</p>
+ <div class="stats"><div class="stat"><b id="courseDone">0</b><span>Modules terminés</span></div><div class="stat"><b id="courseTotal">0</b><span>Modules au programme</span></div><div class="stat"><b id="coursePercent">0%</b><span>Progression globale</span></div></div>
+ <div class="card"><h3>Développement personnel et relations humaines</h3><div id="personalCourses"></div></div>
+ <div class="card"><h3>Raisonnement, culture et compréhension du monde</h3><div id="worldCourses"></div></div>
+ <div class="card"><h3>Économie, finance et compétences pratiques</h3><div id="practicalCourses"></div></div>
+ <div class="card"><h3>Langues étrangères</h3><div id="languageCourses"></div></div>
+ <div class="card"><h3>Ton cours de roumain : méthode de travail</h3><p>Chaque leçon sera travaillée avec ChatGPT en français : règle expliquée simplement, vocabulaire traduit, tableaux de conjugaison, phrases roumaines avec leur traduction, exercices, correction détaillée et petite révision avant de passer à la suite. Les modules cochés sont ton suivi de progression ; ils ne contiennent pas encore les leçons rédigées.</p><p class="small">Ordre conseillé : commence par A1, leçon 1. Une séance de 15 à 20 minutes suffit. Tu peux utiliser BNR pour renforcer ton vocabulaire.</p></div><div class="card"><h3>Comment utiliser les niveaux ?</h3><p><b>Débutant :</b> comprendre les notions et le vocabulaire essentiels.</p><p><b>Intermédiaire :</b> appliquer les notions à des situations concrètes et faire des analyses simples.</p><p><b>Avancé :</b> approfondir, comparer plusieurs approches et réaliser des projets ou études de cas.</p><p class="small">Les cases servent à suivre ta progression, pas à mesurer ton intelligence. Si un module est difficile, tu peux le reprendre avec ton coach.</p></div>
+</section>
+<section class="view" id="coach">
+ <div class="sectiontitle"><h2>Mon coach IA</h2><span class="pill">Izis × ChatGPT</span></div>
+ <div class="card"><h3>Faire analyser ma progression</h3><p class="sub">Izis prépare un résumé avec tes tâches, tes bilans récents, tes habitudes et tes objectifs. Tu peux le copier puis l'envoyer dans ChatGPT.</p>
+ <div id="coachPreview" class="coachbox">Ton résumé apparaîtra ici.</div>
+ <div class="actions"><button class="btn" id="copyCoach">Copier mon dossier de progression</button><a class="btn secondary" id="openChatGPT" href="https://chatgpt.com/" target="_blank" rel="noopener" style="text-decoration:none;display:inline-flex;align-items:center">Ouvrir ChatGPT ↗</a></div>
+ <p class="small">Étape pratique : copie d'abord ton dossier, ouvre ChatGPT, puis colle-le dans la conversation où nous suivons ton développement personnel. Izis ne se connecte pas directement à ton compte ChatGPT.</p></div>
+ <div class="card"><h3>Le prompt de suivi</h3><p class="sub">Ce texte explique à ChatGPT comment t'accompagner.</p><div class="coachbox">Tu es mon coach de développement personnel. Analyse mes données avec honnêteté et bienveillance. Repère mes progrès, mes difficultés récurrentes et les contradictions éventuelles. Ne pose pas de diagnostic psychologique. Donne-moi au maximum trois actions concrètes et réalistes pour la suite, ainsi qu'un exercice court. Ne me culpabilise pas et ne me flatte pas inutilement.</div></div>
+</section>
+<section class="view" id="settings">
+ <div class="sectiontitle"><h2>Réglages et sauvegarde</h2><span class="pill">Garder tes données en sécurité</span></div>
+ <div class="grid"><div class="card"><h3>Rappel quotidien</h3><p class="sub">Choisis l'heure à laquelle Izis doit t'inviter à faire ton bilan.</p><label for="reminderTime">Heure du rappel</label><input type="time" id="reminderTime" value="20:30"><label class="habit"><input type="checkbox" id="reminderEnabled"> Activer le rappel lorsque Izis est ouvert</label><div class="actions"><button class="btn" id="saveReminder">Enregistrer le rappel</button></div><p class="small">Limite : comme Izis est une application locale, le rappel fonctionne uniquement lorsque la page reste ouverte. Les notifications nécessitent l'autorisation du navigateur.</p></div>
+ <div class="card"><h3>Sauvegarder ou restaurer</h3><p class="sub">Tes données sont stockées dans ce navigateur. Exporte régulièrement une copie.</p><div class="actions"><button class="btn secondary" id="exportData2">Exporter mes données</button><label class="btn ghost" for="importFile" style="cursor:pointer;margin:0">Importer une sauvegarde</label><input type="file" id="importFile" accept="application/json" style="display:none"></div><p class="small">L'importation remplace les données actuelles. Fais d'abord une exportation si tu veux les conserver.</p></div></div>
+</section>
+<section class="view" id="history">
+ <div class="sectiontitle"><h2>Mon évolution</h2><div class="actions" style="margin:0"><button class="btn secondary" id="exportData">Exporter mes données</button><button class="btn ghost" id="clearHistory">Tout effacer</button></div></div>
+ <p class="sub">Retrouve tes bilans précédents. Tes données restent enregistrées dans ce navigateur sur cet appareil.</p>
+ <div id="historyList" class="empty">Aucun bilan enregistré pour le moment.</div>
+</section>
+<footer>Izis · Avancer avec lucidité, patience et constance.</footer>
+<script>
+if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+  window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+}
+let izisInstallPrompt;
+window.addEventListener('beforeinstallprompt', (event) => {
+  event.preventDefault(); izisInstallPrompt = event;
+  const b=document.createElement('button'); b.className='btn'; b.textContent='Installer Izis';
+  b.style.position='fixed'; b.style.right='16px'; b.style.bottom='16px'; b.style.zIndex='999';
+  b.onclick=async()=>{if(!izisInstallPrompt)return; izisInstallPrompt.prompt(); await izisInstallPrompt.userChoice; izisInstallPrompt=null; b.remove();};
+  document.body.appendChild(b);
+});
+</script>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const key='izis_v1';
+const dateKey=()=>new Date().toLocaleDateString('en-CA');
+const prettyDate=d=>new Date(d+'T12:00:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+let data=JSON.parse(localStorage.getItem(key)||'{"tasks":{},"reviews":{},"quick":{}}');
+data.habits=data.habits||{};data.learning=data.learning||{};data.courseProgress=data.courseProgress||{};data.settings=data.settings||{reminder:'20:30',enabled:false};
+function save(){localStorage.setItem(key,JSON.stringify(data));render()}
+function dayTasks(){return data.tasks[dateKey()]||[]}
+function render(){
+ const d=dateKey(), tasks=dayTasks(), reviews=Object.keys(data.reviews).sort().reverse();
+ $('todayLabel').textContent=prettyDate(d);$('datePill').textContent=prettyDate(d);
+ $('taskCount').textContent=tasks.filter(t=>t.done).length+'/'+tasks.length;
+ $('streakCount').textContent=reviews.length;
+ $('taskList').innerHTML=tasks.length?tasks.map((t,i)=>taskHTML(t,i)).join(''):'<div class="empty">Tu n’as pas encore ajouté de tâche.</div>';
+ $('todayTasks').innerHTML=tasks.length?tasks.map(t=>`<div class="taskrow ${t.done?'done':''}"><span>${t.done?'✓':'○'}</span><div class="tasktext">${esc(t.text)} <span class="small">· ${esc(t.priority)}</span></div></div>`).join(''):'<div class="empty">Aucune tâche pour aujourd’hui. Ajoute-en dans « Mes tâches ».</div>';
+ $('reviewTasks').innerHTML=tasks.length?tasks.map(t=>`<div class="taskrow ${t.done?'done':''}"><span>${t.done?'✓':'○'}</span><div class="tasktext">${esc(t.text)}</div></div>`).join(''):'<div class="empty">Aucune tâche planifiée.</div>';
+ const q=data.quick[d]||{};$('quickMood').value=q.mood||'';$('quickNote').value=q.note||'';
+ $('moodCount').textContent=(data.reviews[d]?.mood)||q.mood||'—';
+ $('historyList').innerHTML=reviews.length?reviews.map(k=>{let r=data.reviews[k];return `<div class="historyitem"><strong>${prettyDate(k)}</strong><span class="pill">${esc(r.mood||'Humeur non précisée')}</span><p><b>Accompli :</b> ${esc(r.done||'—')}</p><p><b>À améliorer :</b> ${esc(r.improve||'—')}</p><p><b>Pour demain :</b> ${esc(r.tomorrow||'—')}</p><button class="btn ghost" onclick="showReview('${k}')">Voir le bilan</button></div>`}).join(''):'<div class="empty">Aucun bilan enregistré pour le moment.</div>';
+ renderGrowth();renderLearning();$('reminderTime').value=data.settings.reminder||'20:30';$('reminderEnabled').checked=!!data.settings.enabled;updateCoachPreview();
+}
+function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function taskHTML(t,i){return `<div class="taskrow ${t.done?'done':''}"><input type="checkbox" ${t.done?'checked':''} onchange="toggleTask(${i},this.checked)"><div class="tasktext">${esc(t.text)}<div class="small">${esc(t.priority)}</div></div><button class="btn ghost" style="padding:5px 9px" onclick="deleteTask(${i})" aria-label="Supprimer">×</button></div>`}
+window.toggleTask=(i,v)=>{let a=dayTasks();a[i].done=v;save()};
+window.deleteTask=i=>{let a=dayTasks();a.splice(i,1);save()};
+window.showReview=k=>{let r=data.reviews[k];alert(`${prettyDate(k)}\n\nÉmotion : ${r.mood||'—'}\nAccompli : ${r.done||'—'}\nNon fait : ${r.missed||'—'}\nSatisfait : ${r.good||'—'}\nÀ améliorer : ${r.improve||'—'}\nLeçon : ${r.lesson||'—'}\nDemain : ${r.tomorrow||'—'}`)};
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('nav button').forEach(x=>x.classList.remove('active'));document.querySelectorAll('.view').forEach(x=>x.classList.remove('active'));b.classList.add('active');$(b.dataset.tab).classList.add('active')}));
+$('addTask').onclick=()=>{let v=$('taskInput').value.trim();if(!v)return;data.tasks[dateKey()]=dayTasks().concat([{text:v,priority:$('taskPriority').value,done:false}]);$('taskInput').value='';save()};
+$('clearDone').onclick=()=>{data.tasks[dateKey()]=dayTasks().filter(t=>!t.done);save()};
+$('saveQuick').onclick=()=>{data.quick[dateKey()]={mood:$('quickMood').value,note:$('quickNote').value};save();alert('Ton point rapide est enregistré.')};
+$('saveReview').onclick=()=>{let r={mood:$('mood').value,done:$('doneText').value,missed:$('missedText').value,good:$('goodText').value,improve:$('improveText').value,lesson:$('lessonText').value,tomorrow:$('tomorrowText').value};if(!Object.values(r).some(x=>x.trim())){alert('Écris au moins une réponse avant d’enregistrer.');return}data.reviews[dateKey()]=r;save();alert('Bilan enregistré. Bravo pour ce moment de réflexion.');};
+$('resetReview').onclick=()=>{if(confirm('Effacer les réponses du formulaire ?'))document.querySelectorAll('#review textarea,#review select').forEach(x=>x.value='')};
+$('exportData').onclick=exportIzis;
+$('clearHistory').onclick=()=>{if(confirm('Supprimer définitivement toutes les tâches et tous les bilans enregistrés dans ce navigateur ?')){data={tasks:{},reviews:{},quick:{}};save()}};
+
+const habits=[['discipline','J’ai respecté un engagement envers moi-même'],['patience','J’ai fait preuve de patience'],['honnetete','J’ai été honnête, même quand c’était inconfortable'],['humilite','J’ai écouté sans chercher à paraître supérieur'],['confiance','J’ai osé faire quelque chose malgré la peur'],['empathie','J’ai pris en compte le point de vue de quelqu’un']];
+const courseCatalog={
+ personal:[
+  ['emotions','Intelligence émotionnelle','Comprendre les émotions et apprendre à les réguler.',[['Identifier les émotions et leurs fonctions','Distinguer émotion, pensée et comportement','Repérer ses déclencheurs émotionnels'],['Prendre du recul avant de réagir','Gérer frustration, colère et déception','Développer sa stabilité émotionnelle'],['Analyser ses réactions récurrentes','Construire une stratégie personnelle de régulation','Garder son discernement sous pression']]],
+  ['rumination','Rumination et rapport à soi','Apprendre à tirer des leçons sans rester prisonnier de ses erreurs.',[['Comprendre la rumination','Distinguer culpabilité et responsabilité','Décrire une erreur sans se juger'],['Utiliser une méthode pour passer à l’action','Recevoir une critique avec discernement','Transformer une erreur en plan de correction'],['Repérer ses schémas de rumination','Développer une auto-évaluation équilibrée','Accompagner une réflexion difficile avec méthode']]],
+  ['discipline','Discipline et procrastination','Construire des habitudes réalistes et tenir ses engagements.',[['Comprendre pourquoi on procrastine','Découper une tâche en petites actions','Créer une routine minimale'],['Planifier une semaine réaliste','Gérer distractions et téléphone','Suivre ses habitudes et ajuster sa méthode'],['Concevoir un système personnel durable','Prioriser plusieurs objectifs','Évaluer et corriger son organisation']]],
+  ['confiance','Humilité et confiance en soi','Développer une assurance calme sans arrogance.',[['Différencier humilité et dévalorisation','Reconnaître ses forces et limites','Comprendre la comparaison sociale'],['Exprimer un désaccord avec respect','Accepter de ne pas tout savoir','Agir malgré la peur du jugement'],['Développer une confiance fondée sur les compétences','Gérer les rapports de pouvoir sans se rabaisser','Faire une auto-évaluation lucide']]],
+  ['communication','Communication et intelligence sociale','Mieux écouter, converser et comprendre les autres.',[['Écoute active et questions ouvertes','Langage verbal et non verbal','Commencer et entretenir une conversation'],['Exprimer clairement ses besoins','Gérer un désaccord et poser ses limites','Adapter son discours à son interlocuteur'],['Négociation et communication persuasive éthique','Prendre la parole devant un groupe','Analyser une interaction sociale complexe']]],
+  ['sleep','Science du sommeil','Comprendre le sommeil et construire une meilleure hygiène de vie.',[['Cycles et fonctions du sommeil','Rythme circadien et lumière','Habitudes qui favorisent l’endormissement'],['Analyser ses horaires et sa régularité','Comprendre caféine, écrans et siestes','Construire une routine du soir réaliste'],['Évaluer ses habitudes sur plusieurs semaines','Adapter son environnement de sommeil','Distinguer faits scientifiques et idées reçues']]]
+ ],
+ world:[
+  ['logic','Logique, sophismes et biais cognitifs','Penser plus clairement et évaluer les arguments.',[['Faits, opinions et conclusions','Reconnaître quelques sophismes courants','Découvrir les biais de confirmation et d’ancrage'],['Décomposer un argument en prémisses et conclusion','Repérer les généralisations abusives et faux dilemmes','Évaluer la fiabilité d’une source'],['Construire une argumentation solide','Comparer des hypothèses et contre-arguments','Détecter les raisonnements trompeurs dans un débat']]],
+  ['psychology','Psychologie humaine','Comprendre les comportements sans poser de diagnostic.',[['Besoins, motivation et habitudes','Influence du groupe et normes sociales','Perception et mémoire'],['Apprentissage et renforcement','Attitudes, persuasion et conformité','Empathie et prise de perspective'],['Analyser une situation avec plusieurs modèles','Comprendre les limites des expériences psychologiques','Distinguer corrélation et causalité']]],
+  ['geopolitics','Géopolitique et relations internationales','Comprendre les États, les puissances et les rapports internationaux.',[['État, territoire, souveraineté','Puissance, influence et intérêts nationaux','Lire une carte politique'],['Organisations internationales et diplomatie','Commerce, ressources et dépendances','Conflits, alliances et coopération'],['Analyser un enjeu géopolitique avec plusieurs acteurs','Comparer les stratégies de puissance','Construire une note d’analyse argumentée']]],
+  ['history','Histoire et civilisations','Acquérir des repères historiques et comprendre les évolutions.',[['Chronologie et grandes périodes','Sources historiques et vérification','Sociétés et échanges dans l’histoire'],['Empires, colonisation et décolonisation','Révolutions industrielles et transformations','Histoire de l’Afrique de l’Ouest'],['Comparer des interprétations historiques','Relier événements et structures de long terme','Élaborer une synthèse historique sourcée']]],
+  ['power','Pouvoir et stratégie','Comprendre les mécanismes d’influence, de décision et de stratégie.',[['Définir pouvoir, autorité et influence','Identifier les intérêts des acteurs','Comprendre coopération et compétition'],['Négociation et rapport de force','Stratégie, objectifs et ressources','Introduction à L’Art de la guerre et à son contexte'],['Étudier une stratégie sans l’appliquer aveuglément','Analyser les risques et effets indirects','Construire une stratégie éthique et réaliste']]],
+  ['memory','Mémoire et palais de mémoire','Mieux mémoriser et restituer les connaissances.',[['Attention, encodage et rappel','Répétition espacée','Créer des associations simples'],['Construire un palais de mémoire','Organiser des listes et notions dans des lieux','S’entraîner au rappel actif'],['Créer des palais complexes et structurés','Mémoriser un exposé ou un cours','Évaluer et améliorer sa méthode de mémorisation']]]
+ ],
+ practical:[
+  ['economy','Économie','Comprendre la production, les marchés et les décisions économiques.',[['Rareté, besoins et coût d’opportunité','Offre, demande et prix','PIB, inflation et chômage'],['Croissance, productivité et politiques économiques','Monnaie, banques centrales et taux d’intérêt','Commerce international et taux de change'],['Lire des indicateurs économiques','Analyser une politique économique','Étudier une économie nationale avec des données']]],
+  ['finance','Finance et création monétaire','Comprendre banques, monnaie, budget et instruments financiers.',[['Rôle de la monnaie et création monétaire','Budget, épargne et intérêts','Banques et moyens de paiement'],['Crédit, taux, inflation et risque','Actions, obligations et dividendes','Lire un relevé et comprendre des frais financiers'],['Analyser un produit financier et ses risques','Comprendre les marchés financiers et la BRVM','Construire une analyse financière simple']]],
+  ['sales','Vente et négociation commerciale','Savoir comprendre un client, présenter une offre et vendre.',[['Besoin client et proposition de valeur','Argumentaire simple et bénéfices','Accueil, questions et écoute'],['Objections et conclusion de vente','Fidélisation et service après-vente','Prix, marge et rentabilité commerciale'],['Négociation commerciale structurée','Construire un processus de vente','Mesurer les résultats et améliorer une offre']]],
+  ['contracts','Lire et comprendre un contrat','Repérer les clauses importantes et les obligations.',[['Identifier les parties et l’objet du contrat','Comprendre obligations et durée','Repérer prix, paiement et échéances'],['Résiliation, pénalités et responsabilité','Repérer les clauses ambiguës ou déséquilibrées','Faire une checklist avant signature'],['Analyser un contrat complet avec méthode','Comparer plusieurs clauses et leurs effets','Savoir quand demander un avis juridique qualifié']]],
+  ['speaking','Prise de parole en public','Organiser ses idées et parler avec clarté.',[['Structurer une intervention en trois parties','Parler distinctement et gérer son débit','Préparer une présentation de deux minutes'],['Illustrer avec exemples et transitions','Répondre aux questions sans paniquer','Adapter le message au public'],['Construire un exposé convaincant et sourcé','Improviser avec une structure claire','Évaluer et améliorer une prestation orale']]]
+ ],
+ languages:[
+  ['romanian','Roumain — parcours complet A1 à C2','Cours progressif en français : prononciation, grammaire, conjugaison, vocabulaire, phrases traduites, compréhension, expression, exercices et révisions. Prévois des séances courtes de 15 à 20 minutes. Ne valide un module que lorsque tu peux utiliser les notions sans aide.',[
+   ['A1 · Premiers pas : alphabet et sons','Prononciation : ă, â, î, ș, ț et accents','Salutations, présentations et formules de politesse','Pronoms personnels sujets et genre des noms','Articles indéfinis : un, o, niște','Verbes essentiels : a fi (être) et a avea (avoir)','Présent des verbes réguliers en -a, -ea, -e et -i','Négation avec nu et questions simples','Nombres, jours, mois, heure et dates','Vocabulaire : famille, pays, nationalités, métiers','Construire des phrases simples et se présenter','Évaluation A1 : dialogue et présentation personnelle'],
+   ['A2 · Construire des phrases : articles et adjectifs','Articles définis attachés au nom : băiatul, fata','Pluriel des noms et formes fréquentes','Accord des adjectifs en genre et en nombre','Démonstratifs et possessifs','Prépositions de lieu, temps et direction','Verbes fréquents irréguliers au présent','Verbes pronominaux et verbes de mouvement','Passé composé roumain : perfectul compus','Futur proche et futur avec o să','Adverbes de fréquence et de quantité','Comparatif et superlatif','Exprimer goûts, besoins, achats et directions','Questions détaillées et négation','Évaluation A2 : raconter sa journée et demander un service'],
+   ['B1 · Devenir autonome : temps et pronoms','Imparfait roumain : imperfectul','Passé simple littéraire : repérage et compréhension','Futur et conditionnel présent','Pronoms compléments directs et indirects','Pronoms réfléchis et leur position','Cas nominatif, accusatif, génitif et datif','Prépositions et régime des cas','Relatives avec care et constructions complexes','Conjonctions : parce que, bien que, lorsque, si','Exprimer opinion, accord, désaccord et obligation','Raconter un événement passé avec cohérence','Écrire un courriel et tenir une conversation suivie','Compréhension de textes et audio de niveau intermédiaire','Évaluation B1 : récit, lettre et conversation'],
+   ['B2 · Précision : modes et structures avancées','Subjonctif présent : conjunctivul','Conditionnel passé et hypothèses','Voix passive et tournures impersonnelles','Discours indirect et concordance des temps','Gérondif et participes : emplois principaux','Ordre des pronoms clitiques et doubles pronoms','Expressions idiomatiques courantes','Connecteurs logiques et argumentation','Nuances de registre : familier, neutre, soutenu','Presse, débats et textes argumentatifs','Rédiger un texte structuré et défendre une opinion','Évaluation B2 : exposé argumenté et compréhension'],
+   ['C1 · Maîtrise avancée : nuance et fluidité','Subtilités des temps et des modes','Subjonctif et conditionnel dans les nuances de sens','Structures syntaxiques complexes et inversions','Expressions idiomatiques et collocations','Registres professionnels, administratifs et académiques','Connecteurs avancés et cohésion du discours','Comprendre médias, débats et textes spécialisés','Rédiger synthèses, rapports et textes argumentés','Présenter une analyse et répondre aux objections','Corriger les interférences du français vers le roumain','Évaluation C1 : synthèse écrite et présentation orale'],
+   ['C2 · Maîtrise : précision et spontanéité','Nuances fines, implicites, humour et ironie','Variétés régionales et différences de registre','Proverbes, expressions figées et références culturelles','Compréhension de textes littéraires et spécialisés','Argumentation complexe et reformulation précise','Rédaction longue : essai, analyse et texte professionnel','Prise de parole spontanée sur des sujets abstraits','Débattre, négocier et nuancer sans préparation','Révision grammaticale ciblée et correction stylistique','Projet final : dossier écrit et entretien entièrement en roumain']
+  ]]
+ ]
+};
+const levels=['Débutant','Intermédiaire','Avancé'];
+const romanianLevels=['A1 · Débutant','A2 · Élémentaire','B1 · Intermédiaire','B2 · Intermédiaire avancé','C1 · Avancé','C2 · Maîtrise'];
+function renderLearning(){
+ let total=0,done=0;
+ const renderGroup=(arr)=>arr.map(([id,title,desc,lvls])=>{
+  let count=0,finished=0;lvls.forEach((mods,li)=>mods.forEach((m,mi)=>{count++;total++;if(data.courseProgress?.[`${id}_${li}_${mi}`]){finished++;done++}}));
+  return `<details class="coursecard"><summary><span>${title}</span><span class="courseprogress">${finished}/${count}</span></summary><p class="small">${desc}</p>${lvls.map((mods,li)=>`<div class="levelblock"><h5>${(id==='romanian'?romanianLevels:levels)[li]} · ${mods.filter((m,mi)=>data.courseProgress?.[`${id}_${li}_${mi}`]).length}/${mods.length} modules</h5>${mods.map((m,mi)=>{let k=`${id}_${li}_${mi}`;return `<label class="module"><input type="checkbox" ${data.courseProgress?.[k]?'checked':''} onchange="setCourseModule('${k}',this.checked)"><span>${m}</span></label>`}).join('')}</div>`).join('')}</details>`;
+ }).join('');
+ $('personalCourses').innerHTML=renderGroup(courseCatalog.personal);$('worldCourses').innerHTML=renderGroup(courseCatalog.world);$('practicalCourses').innerHTML=renderGroup(courseCatalog.practical);$('languageCourses').innerHTML=renderGroup(courseCatalog.languages);
+ $('courseDone').textContent=done;$('courseTotal').textContent=total;$('coursePercent').textContent=Math.round(done/total*100)+'%';
+}
+window.setCourseModule=(id,v)=>{data.courseProgress=data.courseProgress||{};data.courseProgress[id]=v;save()};
+function renderGrowth(){let now=new Date(),d=dateKey(),wk=[];for(let i=6;i>=0;i--){let x=new Date();x.setDate(x.getDate()-i);wk.push(x.toLocaleDateString('en-CA'))}let weekReviews=wk.filter(k=>data.reviews[k]).length;let weekTasks=wk.flatMap(k=>data.tasks[k]||[]);let done=weekTasks.filter(t=>t.done).length;let month=Object.keys(data.reviews).filter(k=>k.slice(0,7)===d.slice(0,7)).length;$('weekReviews').textContent=weekReviews;$('monthReviews').textContent=month;$('weekTasks').textContent=weekTasks.length?Math.round(done/weekTasks.length*100)+'%':'—';let h=data.habits[d]||{};$('habitList').innerHTML=habits.map(([id,label])=>`<label class="habit"><input type="checkbox" ${h[id]?'checked':''} onchange="setHabit('${id}',this.checked)"><span>${label}</span></label>`).join('');let score=habits.filter(([id])=>h[id]).length;$('habitScore').textContent=`${score} habitude(s) cochée(s) sur ${habits.length} aujourd’hui.`;$('weekChart').innerHTML=wk.map(k=>{let n=data.reviews[k]?1:0;let day=new Date(k+'T12:00:00').toLocaleDateString('fr-FR',{weekday:'short'});return `<div class="metric"><span>${day}</span><div class="barline"><span style="width:${n*100}%"></span></div><b>${n?'1':'0'}</b></div>`}).join('');let totalTasks=Object.entries(data.tasks).filter(([k])=>k.slice(0,7)===d.slice(0,7)).flatMap(([,v])=>v);let completed=totalTasks.filter(t=>t.done).length;$('monthSummary').innerHTML=`<p><b>${month}</b> bilan(s) enregistré(s) ce mois-ci.</p><p><b>${completed}/${totalTasks.length}</b> tâches terminées parmi celles planifiées ce mois-ci.</p><p><b>${Object.keys(data.habits).filter(k=>k.slice(0,7)===d.slice(0,7)).length}</b> jour(s) avec suivi des habitudes.</p>`}
+window.setHabit=(id,v)=>{data.habits[dateKey()]=data.habits[dateKey()]||{};data.habits[dateKey()][id]=v;save()};
+function coachText(){let keys=Object.keys(data.reviews).sort().reverse().slice(0,7);let lines=['DOSSIER DE PROGRESSION IZIS','Date : '+prettyDate(dateKey()),'','OBJECTIFS PERSONNELS : discipline, honnêteté, humilité, patience, confiance en soi.','Axes de travail : maîtrise émotionnelle, procrastination, estime de soi, persévérance et intelligence sociale.','','TÂCHES DU JOUR :',...dayTasks().map(t=>`${t.done?'[FAIT]':'[À FAIRE]'} ${t.text} (${t.priority})`),'','HABITUDES DU JOUR :',...habits.map(([id,label])=>`${data.habits[dateKey()]?.[id]?'[OUI]':'[NON]'} ${label}`),'','MODULES DE COURS TERMINÉS :',...Object.entries(data.courseProgress||{}).filter(([k,v])=>v).map(([k])=>'[TERMINÉ] '+k),'','BILANS RÉCENTS :'];keys.forEach(k=>{let r=data.reviews[k];lines.push('\n'+prettyDate(k),`Humeur : ${r.mood||'—'}`,`Accompli : ${r.done||'—'}`,`Non fait / pourquoi : ${r.missed||'—'}`,`Satisfait : ${r.good||'—'}`,`À améliorer : ${r.improve||'—'}`,`Leçon : ${r.lesson||'—'}`,`Priorité suivante : ${r.tomorrow||'—'}`)});return lines.join('\n')}
+function updateCoachPreview(){let el=$('coachPreview');if(el)el.textContent=coachText()}
+$('copyCoach').onclick=async()=>{let t=coachText();try{await navigator.clipboard.writeText(t);alert('Dossier copié. Ouvre ChatGPT et colle-le dans notre conversation de suivi.')}catch(e){let ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();alert('Dossier copié. Colle-le dans ChatGPT.')}};
+function exportIzis(){let blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='izis-sauvegarde-'+dateKey()+'.json';a.click();URL.revokeObjectURL(url)}
+$('exportData2').onclick=exportIzis;
+$('importFile').onchange=async e=>{let f=e.target.files[0];if(!f)return;try{let obj=JSON.parse(await f.text());if(!obj||typeof obj!=='object'||!obj.tasks||!obj.reviews)throw Error('Format invalide');if(confirm('Remplacer toutes les données actuelles par cette sauvegarde ?')){data={...obj,habits:obj.habits||{},learning:obj.learning||{},courseProgress:obj.courseProgress||{},settings:obj.settings||{reminder:'20:30',enabled:false}};save();alert('Sauvegarde importée.')}}catch(err){alert('Impossible de lire cette sauvegarde.')}e.target.value=''};
+$('saveReminder').onclick=async()=>{data.settings.reminder=$('reminderTime').value||'20:30';data.settings.enabled=$('reminderEnabled').checked;if(data.settings.enabled&&'Notification'in window&&Notification.permission==='default'){try{await Notification.requestPermission()}catch(e){}}save();alert('Réglage enregistré. Le rappel fonctionne uniquement tant que la page Izis reste ouverte.')};
+let lastReminder='';setInterval(()=>{if(!data.settings.enabled)return;let now=new Date(),hm=now.toTimeString().slice(0,5),stamp=dateKey()+' '+hm;if(hm===data.settings.reminder&&lastReminder!==stamp){lastReminder=stamp;if('Notification'in window&&Notification.permission==='granted')new Notification('Izis — Ton bilan du jour',{body:'Prends quelques minutes pour faire le point sur ta journée.'});else alert('Izis : c’est le moment de faire ton bilan quotidien.')}},20000);
+
+render();
+</script>
+</body></html>
