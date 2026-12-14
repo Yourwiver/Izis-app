@@ -23,71 +23,6 @@ label{display:block;font-size:13px;font-weight:650;margin:13px 0 6px}input,texta
 footer{text-align:center;color:var(--muted);font-size:12px;padding:15px}
 .barline{height:10px;background:#edf1ec;border-radius:20px;overflow:hidden}.barline span{display:block;height:100%;background:#4c8063;border-radius:20px}.habit{display:flex;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid var(--line)}.habit input{width:19px;height:19px;accent-color:var(--green)}.course{padding:13px;border:1px solid var(--line);border-radius:12px;margin:10px 0}.course h4{margin:0 0 5px}.coachbox{background:#f0f5f0;border:1px solid #dce9dd;border-radius:14px;padding:15px;white-space:pre-wrap;font-size:13px}.metric{display:grid;grid-template-columns:90px 1fr 40px;align-items:center;gap:9px;margin:12px 0;font-size:13px}.metric .barline{height:12px}.coursecard{border:1px solid var(--line);border-radius:13px;padding:14px;margin:12px 0;background:#fff}.coursecard summary{cursor:pointer;font-weight:750;display:flex;justify-content:space-between;gap:10px;align-items:center}.coursecard details{margin-top:10px}.levelblock{background:#f7f9f6;border-radius:10px;padding:11px;margin:9px 0}.levelblock h5{margin:0 0 7px;font-size:13px;color:var(--green)}.module{display:flex;gap:9px;align-items:flex-start;padding:7px 0;font-size:13px}.module input{width:17px;height:17px;flex:0 0 17px;margin:2px 0 0;accent-color:var(--green)}.courseprogress{font-size:12px;color:var(--muted);font-weight:600}.levelhint{font-size:12px;color:var(--muted);margin:5px 0 0}
 @media(max-width:760px){.grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(3,1fr)}main{margin-top:16px}.card{padding:16px}.date{display:none}}
-
-/* Identité Izis : signature élégante et thèmes adaptatifs */
-:root{--bg:#f4f2ec;--paper:#fffefa;--ink:#202b3c;--muted:#778091;--line:#e5e3dc;--green:#243b5a;--mint:#e9eef5;--gold:#b58a42;--red:#a84e45;--shadow:0 12px 34px rgba(30,42,60,.07);--accent:#243b5a;--accent-soft:#e9eef5;--surface-soft:#f7f6f1}
-body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
-header{background:linear-gradient(130deg,#101d36,#263e61)}
-.logo{background:linear-gradient(145deg,#f8f1df,#e8d7ad);color:#1b2c48;border:1px solid #d4b66f;box-shadow:0 5px 18px rgba(0,0,0,.16);font-size:30px}
-.logo svg{width:35px;height:35px;display:block}
-.brand-word{font-family:Georgia,'Times New Roman',serif!important;font-size:30px!important;font-weight:600;letter-spacing:.4px!important;line-height:1.1}
-.brand-word .brand-initial{font-size:1.03em}
-.star-i{position:relative;display:inline-block;margin-right:1px}
-.star-mark{position:absolute;left:50%;top:-.53em;transform:translateX(-50%);font-family:Arial,sans-serif;font-size:.43em;font-weight:400;color:#d9b66f;-webkit-text-stroke:.45px #d9b66f;line-height:1}
-.top-actions{display:flex;align-items:center;gap:12px}
-.theme-toggle{width:38px;height:38px;border-radius:50%;border:1px solid rgba(226,203,151,.55);background:rgba(255,255,255,.10);color:#e5c77e;font-size:18px;cursor:pointer}
-nav button.active{background:#e9eef5;color:#243b5a}
-.lang-hero{background:linear-gradient(130deg,#172943,#314d72);color:#fff;border-radius:18px;padding:20px;margin-bottom:16px}
-.lang-hero h2{margin:0 0 5px;font-family:Georgia,serif;font-size:25px}
-.lang-hero p{margin:0;color:#d7e0ec;font-size:13px}
-.lang-tabs{display:flex;gap:8px;overflow:auto;margin:12px 0 16px;padding:3px 0}
-.lang-tabs button{border:1px solid var(--line);background:var(--paper);color:var(--muted);padding:9px 13px;border-radius:999px;white-space:nowrap;font-weight:700}
-.lang-tabs button.active{background:var(--accent);color:white;border-color:var(--accent)}
-.lang-panel{display:none}.lang-panel.active{display:block}
-.level-card{border:1px solid var(--line);background:var(--paper);border-radius:14px;padding:14px;margin:10px 0}
-.level-card summary{cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:750}
-.lesson-list{display:grid;gap:8px;margin-top:12px}
-.lesson-button,.word-chip{border:1px solid var(--line);background:var(--surface-soft);color:var(--ink);border-radius:11px;padding:11px;text-align:left;cursor:pointer}
-.lesson-button small{display:block;color:var(--muted);margin-top:3px}
-.lesson-detail{background:var(--surface-soft);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}
-.lesson-detail h3{margin:0 0 8px}
-.lesson-art{display:flex;align-items:center;justify-content:center;gap:12px;background:var(--accent-soft);border-radius:13px;padding:18px;margin-top:13px;color:var(--accent);font-size:26px}
-.vocab-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
-.word-chip{display:flex;justify-content:space-between;align-items:center;gap:8px}
-.word-chip strong{font-size:16px;color:var(--accent)}
-.word-chip span{font-size:12px;color:var(--muted)}
-.word-chip button{border:0;background:transparent;color:var(--gold);font-size:19px;cursor:pointer}
-.exercise-card{border:1px solid var(--line);background:var(--paper);border-radius:14px;padding:15px;margin:11px 0}
-.exercise-card.done{border-color:#8eb69a;background:var(--surface-soft)}
-.exercise-choice{display:block;width:100%;text-align:left;border:1px solid var(--line);background:var(--surface-soft);color:var(--ink);border-radius:10px;padding:10px 12px;margin:7px 0;cursor:pointer}
-.exercise-choice:disabled{opacity:.8;cursor:default}
-.exercise-feedback{font-size:13px;margin-top:9px;padding:10px;border-radius:9px;background:var(--accent-soft);color:var(--ink)}
-.daily-progress{height:9px;background:var(--line);border-radius:20px;overflow:hidden}
-.daily-progress span{display:block;height:100%;background:var(--gold);border-radius:20px}
-.speech-box{background:var(--surface-soft);border:1px solid var(--line);border-radius:14px;padding:15px}
-.speech-target{font-family:Georgia,serif;font-size:27px;color:var(--accent);font-weight:700}
-.theme-choice{display:flex;gap:8px;flex-wrap:wrap}
-.theme-choice button{border:1px solid var(--line);background:var(--paper);color:var(--ink);padding:9px 13px;border-radius:10px;cursor:pointer}
-.theme-choice button.active{background:var(--accent);color:white}
-[data-theme="dark"]{--bg:#101827;--paper:#182438;--ink:#edf1f7;--muted:#aab6c8;--line:#2c3b52;--green:#d9b66f;--mint:#26364e;--gold:#e1c27b;--shadow:0 12px 34px rgba(0,0,0,.22);--accent:#e1c27b;--accent-soft:#26364e;--surface-soft:#202f45}
-[data-theme="dark"] body{background:var(--bg);color:var(--ink)}
-[data-theme="dark"] nav{background:#162238;border-color:var(--line)}
-[data-theme="dark"] nav button{color:var(--muted)}
-[data-theme="dark"] nav button.active{background:#34435a;color:#f4d994}
-[data-theme="dark"] .card,[data-theme="dark"] .stat,[data-theme="dark"] .historyitem,[data-theme="dark"] .coursecard,[data-theme="dark"] .course,[data-theme="dark"] .coursecard{background:var(--paper);border-color:var(--line);color:var(--ink)}
-[data-theme="dark"] .levelblock,[data-theme="dark"] .coachbox{background:var(--surface-soft);border-color:var(--line);color:var(--ink)}
-[data-theme="dark"] input,[data-theme="dark"] textarea,[data-theme="dark"] select{background:#202f45;color:var(--ink);border-color:#40516a}
-[data-theme="dark"] .btn{background:#c6a15a;color:#172238}
-[data-theme="dark"] .btn.secondary,[data-theme="dark"] .btn.ghost{background:#2b3b53;color:#f1dfb7}
-[data-theme="dark"] .taskrow,[data-theme="dark"] .habit{border-color:var(--line)}
-[data-theme="dark"] .notice{background:#3b3427;border-color:#6a5835;color:#f1dfb7}
-[data-theme="dark"] .barline{background:#2c3b52}
-[data-theme="dark"] .barline span{background:#d9b66f}
-[data-theme="dark"] .pill{background:#34435a;color:#f1d99e}
-[data-theme="dark"] .lang-hero{background:linear-gradient(130deg,#0c1525,#263a59)}
-[data-theme="dark"] .logo{background:#202f45}
-@media(max-width:520px){.vocab-grid{grid-template-columns:1fr}.brand-word{font-size:27px!important}.top-actions{gap:6px}}
-
 </style>
 </head>
 <body>
@@ -96,7 +31,7 @@ nav button.active{background:#e9eef5;color:#243b5a}
  <div class="hero"><h2>Deviens la personne que tu veux être.</h2><p>Un jour à la fois. Observe tes journées, tiens tes engagements et apprends de tes expériences.</p></div>
 </header>
 <nav>
- <button class="active" data-tab="today">Accueil</button><button data-tab="plan">Mes tâches</button><button data-tab="review">Bilan du jour</button><button data-tab="growth">Progression</button><button data-tab="learn">Apprendre</button><button data-tab="languages">Langues</button><button data-tab="coach">Mon coach IA</button><button data-tab="settings">Réglages</button><button data-tab="history">Historique</button>
+ <button class="active" data-tab="today">Aujourd’hui</button><button data-tab="plan">Mes tâches</button><button data-tab="review">Bilan du jour</button><button data-tab="growth">Progression</button><button data-tab="learn">Apprendre</button><button data-tab="coach">Mon coach IA</button><button data-tab="settings">Réglages</button><button data-tab="history">Historique</button>
 </nav>
 <main>
 <section class="view active" id="today">
@@ -173,34 +108,6 @@ nav button.active{background:#e9eef5;color:#243b5a}
  <div class="card"><h3>Langues étrangères</h3><div id="languageCourses"></div></div>
  <div class="card"><h3>Ton cours de roumain : méthode de travail</h3><p>Chaque leçon sera travaillée avec ChatGPT en français : règle expliquée simplement, vocabulaire traduit, tableaux de conjugaison, phrases roumaines avec leur traduction, exercices, correction détaillée et petite révision avant de passer à la suite. Les modules cochés sont ton suivi de progression ; ils ne contiennent pas encore les leçons rédigées.</p><p class="small">Ordre conseillé : commence par A1, leçon 1. Une séance de 15 à 20 minutes suffit. Tu peux utiliser BNR pour renforcer ton vocabulaire.</p></div><div class="card"><h3>Comment utiliser les niveaux ?</h3><p><b>Débutant :</b> comprendre les notions et le vocabulaire essentiels.</p><p><b>Intermédiaire :</b> appliquer les notions à des situations concrètes et faire des analyses simples.</p><p><b>Avancé :</b> approfondir, comparer plusieurs approches et réaliser des projets ou études de cas.</p><p class="small">Les cases servent à suivre ta progression, pas à mesurer ton intelligence. Si un module est difficile, tu peux le reprendre avec ton coach.</p></div>
 </section>
-
-<section class="view" id="languages">
- <div class="sectiontitle"><h2>Langues</h2><span class="pill">Ton atelier linguistique</span></div>
- <div class="lang-hero"><div class="small" style="color:#e6cf9d;letter-spacing:1.5px">IZIS · LANGUES</div><h2>Roumain 🇷🇴</h2><p>Un parcours progressif, de A1 à C2. Grammaire, vocabulaire, pratique et prononciation réunis au même endroit.</p></div>
- <div class="stats"><div class="stat"><b id="roDone">0</b><span>Exercices terminés</span></div><div class="stat"><b id="roPending">0</b><span>À faire</span></div><div class="stat"><b id="roGrammarDone">0</b><span>Leçons validées</span></div></div>
- <div class="lang-tabs" role="tablist">
-  <button class="active" data-langtab="grammar">Grammaire</button><button data-langtab="vocabulary">Vocabulaire</button><button data-langtab="exercises">5 exercices</button><button data-langtab="speaking">Parler</button>
- </div>
- <div class="lang-panel active" id="lang-grammar">
-  <div class="card"><h3>Grammaire par niveau</h3><p class="sub">Avance à ton rythme. Chaque niveau contient ses propres chapitres et leçons. Ouvre une leçon pour découvrir sa fiche et son activité de mémorisation.</p><div id="romanianGrammar"></div></div>
-  <div class="card"><h3>Leçon sélectionnée</h3><div id="romanianLessonDetail" class="empty">Choisis une leçon dans un niveau pour l'ouvrir ici.</div></div>
- </div>
- <div class="lang-panel" id="lang-vocabulary">
-  <div class="card"><h3>Vocabulaire roumain</h3><p class="sub">Appuie sur le haut-parleur pour écouter chaque mot. Les mots seront enrichis progressivement par thème.</p><label for="vocabSearch">Rechercher un mot ou une traduction</label><input id="vocabSearch" placeholder="Ex. : maison, apă, famille…"><div id="romanianVocabulary" class="vocab-grid" style="margin-top:13px"></div></div>
- </div>
- <div class="lang-panel" id="lang-exercises">
-  <div class="card"><div class="sectiontitle"><h3>Ta mission quotidienne</h3><span class="pill">5 nouveaux / jour</span></div><p class="sub">Les exercices non terminés restent dans ta liste. Chaque nouvelle journée ajoute cinq exercices supplémentaires : rien n'est supprimé.</p><div class="daily-progress"><span id="exerciseProgressBar" style="width:0%"></span></div><p class="small" id="exerciseProgressText" style="margin-top:8px">0 exercice terminé</p><div id="exerciseLastFeedback"></div><div id="romanianExercises"></div></div>
- </div>
- <div class="lang-panel" id="lang-speaking">
-  <div class="card"><h3>Atelier de prononciation</h3><p class="sub">Écoute un mot, répète-le puis compare la phrase reconnue à la phrase attendue. La note mesure la correspondance du texte reconnu, pas parfaitement ton accent.</p>
-   <div class="speech-box"><div class="small">Phrase à prononcer</div><div class="speech-target" id="speechTarget">Bună ziua!</div><div class="actions"><button class="btn secondary" id="playSpeech">▶ Écouter</button><button class="btn" id="recordSpeech">🎙 Répéter au micro</button></div><p class="small" id="speechStatus">Le microphone dépend de la prise en charge de la reconnaissance vocale par ton navigateur.</p><div id="speechScore"></div></div>
-   <div class="actions"><button class="btn ghost" id="nextSpeech">Autre phrase</button></div>
-  </div>
-  <div class="card"><h3>Écoute les mots directement</h3><p class="sub">Tu peux aussi appuyer sur les mots de vocabulaire pour entendre leur prononciation.</p><div id="speechWordList" class="vocab-grid"></div></div>
- </div>
- <div class="card"><h3>Autres langues</h3><p class="sub">La structure est prête à accueillir d'autres langues lorsque tu décideras lesquelles ajouter.</p><div class="course"><strong>🇷🇴 Roumain</strong><span class="pill">Disponible</span><p class="small">Parcours A1 à C2</p></div><div class="course"><strong>＋ Ajouter une langue</strong><p class="small">D'autres langues pourront être ajoutées depuis cet espace, sans modifier l'organisation du roumain.</p></div></div>
-</section>
-
 <section class="view" id="coach">
  <div class="sectiontitle"><h2>Mon coach IA</h2><span class="pill">Izis × ChatGPT</span></div>
  <div class="card"><h3>Faire analyser ma progression</h3><p class="sub">Izis prépare un résumé avec tes tâches, tes bilans récents, tes habitudes et tes objectifs. Tu peux le copier puis l'envoyer dans ChatGPT.</p>
@@ -211,7 +118,7 @@ nav button.active{background:#e9eef5;color:#243b5a}
 </section>
 <section class="view" id="settings">
  <div class="sectiontitle"><h2>Réglages et sauvegarde</h2><span class="pill">Garder tes données en sécurité</span></div>
- <div class="grid"><div class="card"><h3>Apparence</h3><p class="sub">Choisis le thème qui te convient. Le mode automatique suit le réglage de ton téléphone.</p><div class="theme-choice"><button type="button" data-theme-choice="light">☀ Clair</button><button type="button" data-theme-choice="dark">☾ Sombre</button><button type="button" data-theme-choice="system">◐ Automatique</button></div><p class="small" id="themeStatus">Thème actuel : automatique.</p></div><div class="card"><h3>Rappel quotidien</h3><p class="sub">Choisis l'heure à laquelle Izis doit t'inviter à faire ton bilan.</p><label for="reminderTime">Heure du rappel</label><input type="time" id="reminderTime" value="20:30"><label class="habit"><input type="checkbox" id="reminderEnabled"> Activer le rappel lorsque Izis est ouvert</label><div class="actions"><button class="btn" id="saveReminder">Enregistrer le rappel</button></div><p class="small">Limite : comme Izis est une application locale, le rappel fonctionne uniquement lorsque la page reste ouverte. Les notifications nécessitent l'autorisation du navigateur.</p></div>
+ <div class="grid"><div class="card"><h3>Rappel quotidien</h3><p class="sub">Choisis l'heure à laquelle Izis doit t'inviter à faire ton bilan.</p><label for="reminderTime">Heure du rappel</label><input type="time" id="reminderTime" value="20:30"><label class="habit"><input type="checkbox" id="reminderEnabled"> Activer le rappel lorsque Izis est ouvert</label><div class="actions"><button class="btn" id="saveReminder">Enregistrer le rappel</button></div><p class="small">Limite : comme Izis est une application locale, le rappel fonctionne uniquement lorsque la page reste ouverte. Les notifications nécessitent l'autorisation du navigateur.</p></div>
  <div class="card"><h3>Sauvegarder ou restaurer</h3><p class="sub">Tes données sont stockées dans ce navigateur. Exporte régulièrement une copie.</p><div class="actions"><button class="btn secondary" id="exportData2">Exporter mes données</button><label class="btn ghost" for="importFile" style="cursor:pointer;margin:0">Importer une sauvegarde</label><input type="file" id="importFile" accept="application/json" style="display:none"></div><p class="small">L'importation remplace les données actuelles. Fais d'abord une exportation si tu veux les conserver.</p></div></div>
 </section>
 <section class="view" id="history">
@@ -254,7 +161,7 @@ function render(){
  const q=data.quick[d]||{};$('quickMood').value=q.mood||'';$('quickNote').value=q.note||'';
  $('moodCount').textContent=(data.reviews[d]?.mood)||q.mood||'—';
  $('historyList').innerHTML=reviews.length?reviews.map(k=>{let r=data.reviews[k];return `<div class="historyitem"><strong>${prettyDate(k)}</strong><span class="pill">${esc(r.mood||'Humeur non précisée')}</span><p><b>Accompli :</b> ${esc(r.done||'—')}</p><p><b>À améliorer :</b> ${esc(r.improve||'—')}</p><p><b>Pour demain :</b> ${esc(r.tomorrow||'—')}</p><button class="btn ghost" onclick="showReview('${k}')">Voir le bilan</button></div>`}).join(''):'<div class="empty">Aucun bilan enregistré pour le moment.</div>';
- renderGrowth();renderLearning();renderLanguages();$('reminderTime').value=data.settings.reminder||'20:30';$('reminderEnabled').checked=!!data.settings.enabled;updateCoachPreview();
+ renderGrowth();renderLearning();$('reminderTime').value=data.settings.reminder||'20:30';$('reminderEnabled').checked=!!data.settings.enabled;updateCoachPreview();
 }
 function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function taskHTML(t,i){return `<div class="taskrow ${t.done?'done':''}"><input type="checkbox" ${t.done?'checked':''} onchange="toggleTask(${i},this.checked)"><div class="tasktext">${esc(t.text)}<div class="small">${esc(t.priority)}</div></div><button class="btn ghost" style="padding:5px 9px" onclick="deleteTask(${i})" aria-label="Supprimer">×</button></div>`}
@@ -308,149 +215,6 @@ const courseCatalog={
 };
 const levels=['Débutant','Intermédiaire','Avancé'];
 const romanianLevels=['A1 · Débutant','A2 · Élémentaire','B1 · Intermédiaire','B2 · Intermédiaire avancé','C1 · Avancé','C2 · Maîtrise'];
-
-const roVocabulary=[
- ['Bună','Salut / Bonjour','Salutations'],['Bună ziua','Bonjour','Salutations'],['La revedere','Au revoir','Salutations'],['Mulțumesc','Merci','Salutations'],['Te rog','S’il te plaît','Politesse'],['Da','Oui','Essentiels'],['Nu','Non','Essentiels'],['Apă','Eau','Maison'],['Pâine','Pain','Alimentation'],['Casă','Maison','Maison'],['Carte','Livre','Objets'],['Școală','École','Lieux'],['Familie','Famille','Famille'],['Mamă','Mère','Famille'],['Tată','Père','Famille'],['Prieten','Ami','Relations'],['A învăța','Apprendre','Verbes'],['A vorbi','Parler','Verbes'],['A merge','Aller','Verbes'],['Frumos','Beau / joli','Adjectifs']
-];
-const roExercisePool=[
- {q:'Comment dit-on « merci » en roumain ?',o:['Mulțumesc','Te rog','La revedere'],a:0,e:'Mulțumesc signifie « merci ».',t:'Vocabulaire'},
- {q:'Que signifie « apă » ?',o:['Pain','Eau','Maison'],a:1,e:'Apă signifie « eau ».',t:'Vocabulaire'},
- {q:'Choisis le pronom qui signifie « je ».',o:['Tu','Eu','Ea'],a:1,e:'Eu signifie « je ».',t:'Grammaire'},
- {q:'Complète : Eu ___ student.',o:['sunt','ești','este'],a:0,e:'Sunt est la forme de a fi avec eu.',t:'Conjugaison'},
- {q:'Comment dit-on « au revoir » ?',o:['Bună','Mulțumesc','La revedere'],a:2,e:'La revedere signifie « au revoir ».',t:'Vocabulaire'},
- {q:'Quel article indéfini accompagne « fată » (fille) ?',o:['un','o','niște'],a:1,e:'On dit o fată : « une fille ».',t:'Articles'},
- {q:'Que signifie « pâine » ?',o:['Pain','Eau','Livre'],a:0,e:'Pâine signifie « pain ».',t:'Vocabulaire'},
- {q:'Choisis la négation correcte : « Je ne parle pas ».',o:['Eu nu vorbesc','Eu vorbesc nu','Nu eu vorbesc'],a:0,e:'La négation nu se place avant le verbe : Eu nu vorbesc.',t:'Phrase'},
- {q:'Que signifie « familie » ?',o:['Ami','Famille','École'],a:1,e:'Familie signifie « famille ».',t:'Vocabulaire'},
- {q:'Complète : Tu ___ acasă. (Tu es à la maison.)',o:['sunt','ești','este'],a:1,e:'Ești est la forme de a fi avec tu.',t:'Conjugaison'},
- {q:'Comment dit-on « oui » ?',o:['Nu','Da','Te rog'],a:1,e:'Da signifie « oui ».',t:'Vocabulaire'},
- {q:'Quel mot signifie « livre » ?',o:['Carte','Casă','Școală'],a:0,e:'Carte signifie « livre » en roumain.',t:'Vocabulaire'},
- {q:'Choisis la bonne phrase pour « Elle est ici ».',o:['Ea este aici','El sunt aici','Ea ești aici'],a:0,e:'Ea este aici : elle est ici.',t:'Phrase'},
- {q:'Que signifie « a învăța » ?',o:['Parler','Apprendre','Aller'],a:1,e:'A învăța signifie « apprendre ».',t:'Verbes'},
- {q:'Comment dit-on « s’il te plaît » ?',o:['Te rog','Mulțumesc','Bună ziua'],a:0,e:'Te rog signifie « s’il te plaît ».',t:'Politesse'},
- {q:'Quel pronom signifie « elle » ?',o:['El','Eu','Ea'],a:2,e:'Ea signifie « elle ».',t:'Pronoms'},
- {q:'Complète : Noi ___ prieteni. (Nous sommes amis.)',o:['suntem','sunteți','sunt'],a:0,e:'Suntem est la forme de a fi avec noi.',t:'Conjugaison'},
- {q:'Que signifie « școală » ?',o:['Maison','École','Famille'],a:1,e:'Școală signifie « école ».',t:'Vocabulaire'},
- {q:'Quel mot signifie « beau / joli » ?',o:['Frumos','Prieten','Apă'],a:0,e:'Frumos signifie « beau » au masculin.',t:'Adjectifs'},
- {q:'Comment dit-on « parler » ?',o:['A merge','A vorbi','A avea'],a:1,e:'A vorbi signifie « parler ».',t:'Verbes'}
-];
-const roSpeechPhrases=['Bună ziua!','Mulțumesc foarte mult.','Eu învăț limba română.','Cum te cheamă?','Mă numesc Eraste.','Unde este casa?'];
-function ensureDailyRomanianExercises(){
- data.languagePractice=data.languagePractice||{pending:[],completed:[],generatedDates:[]};
- const lp=data.languagePractice;lp.pending=lp.pending||[];lp.completed=lp.completed||[];lp.generatedDates=lp.generatedDates||[];
- const today=dateKey();
- let last=lp.generatedDates.slice().sort().slice(-1)[0];
- const dates=[];
- if(!last){dates.push(today)}
- else{
-  let cursor=new Date(last+'T12:00:00');cursor.setDate(cursor.getDate()+1);
-  const end=new Date(today+'T12:00:00');
-  while(cursor<=end){dates.push(cursor.toLocaleDateString('en-CA'));cursor.setDate(cursor.getDate()+1)}
- }
- dates.forEach((day,di)=>{
-  const start=(lp.generatedDates.length*5)%roExercisePool.length;
-  for(let n=0;n<5;n++){
-   const item=roExercisePool[(start+n)%roExercisePool.length];
-   lp.pending.push({id:day+'_'+n+'_'+(start+n),date:day,question:item.q,options:item.o,answer:item.a,explanation:item.e,category:item.t,done:false});
-  }
-  lp.generatedDates.push(day);
- });
- if(dates.length)localStorage.setItem(key,JSON.stringify(data));
-}
-function renderRomanianGrammar(){
- const holder=$('romanianGrammar');if(!holder)return;
- const levels=courseCatalog.languages[0][3];
- holder.innerHTML=levels.map((items,li)=>`<details class="level-card" ${li===0?'open':''}><summary><span>${romanianLevels[li]}</span><span class="courseprogress">${items.length} leçons</span></summary><div class="lesson-list">${items.map((title,mi)=>`<button class="lesson-button" onclick="openRomanianLesson(${li},${mi})">${esc(title)}<small>${li===0?'Fondamentaux':li<2?'Consolidation':li<4?'Approfondissement':'Maîtrise'} · Ouvrir la leçon ↗</small></button>`).join('')}</div></details>`).join('');
-}
-window.openRomanianLesson=(li,mi)=>{
- const title=courseCatalog.languages[0][3][li][mi];
- const sample=li===0&&mi===0?'<p>Le roumain utilise l’alphabet latin avec cinq lettres particulières : ă, â, î, ș et ț.</p><p><b>À retenir :</b> ș se prononce comme « ch » dans « chat » ; ț ressemble au « ts » de « tsar ». Les sons ă, â et î demandent une écoute répétée.</p><div class="lesson-art"><span>Ă</span><span>Â</span><span>Î</span><span>Ș</span><span>Ț</span></div>':
- li===0&&mi===2?'<p>Les pronoms sujets principaux sont : <b>eu</b> (je), <b>tu</b> (tu), <b>el</b> (il), <b>ea</b> (elle), <b>noi</b> (nous), <b>voi</b> (vous), <b>ei/ele</b> (ils/elles).</p><div class="lesson-art"><span>Eu</span><span>Tu</span><span>El</span><span>Ea</span></div>':
- `<p>Cette leçon fait partie du niveau ${romanianLevels[li]}. Elle sera expliquée en français avec une règle simple, des exemples roumains traduits et un exercice de réemploi.</p><p><b>Conseil :</b> lis les exemples à voix haute, puis essaie de les reformuler sans regarder.</p><div class="lesson-art"><span>📖</span><span>✦</span><span>✍️</span></div>`;
- const keyProgress=`romanian_${li}_${mi}`;
- $('romanianLessonDetail').innerHTML=`<div class="lesson-detail"><div class="small">${romanianLevels[li]}</div><h3>${esc(title)}</h3>${sample}<p><b>Mini-défi :</b> formule un exemple personnel en roumain avec cette notion.</p><div class="actions"><button class="btn secondary" onclick="speakRomanian('${esc(title).replace(/'/g,"\\'")}')">🔊 Écouter le titre</button><button class="btn" onclick="markRomanianLesson('${keyProgress}')">${data.courseProgress?.[keyProgress]?'Leçon validée ✓':'Valider cette leçon'}</button></div></div>`;
-};
-window.markRomanianLesson=(k)=>{data.courseProgress=data.courseProgress||{};data.courseProgress[k]=true;localStorage.setItem(key,JSON.stringify(data));renderRomanianGrammar();$('roGrammarDone').textContent=Object.keys(data.courseProgress).filter(k=>k.startsWith('romanian_')&&data.courseProgress[k]).length;alert('Leçon enregistrée dans ta progression.')};
-function speakRomanian(text){
- if(!('speechSynthesis'in window)){alert('La lecture audio n’est pas prise en charge par ce navigateur.');return}
- speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='ro-RO';u.rate=.88;
- const voices=speechSynthesis.getVoices();const ro=voices.find(v=>v.lang&&v.lang.toLowerCase().startsWith('ro'));if(ro)u.voice=ro;speechSynthesis.speak(u);
-}
-window.speakRomanian=speakRomanian;
-function renderRomanianVocabulary(){
- const q=($('vocabSearch')?.value||'').toLowerCase().trim();
- const words=roVocabulary.filter(w=>!q||w.join(' ').toLowerCase().includes(q));
- $('romanianVocabulary').innerHTML=words.map(w=>`<div class="word-chip"><div><strong>${esc(w[0])}</strong><br><span>${esc(w[1])} · ${esc(w[2])}</span></div><button aria-label="Écouter ${esc(w[0])}" onclick="speakRomanian('${w[0].replace(/'/g,"\\'")}')">🔊</button></div>`).join('')||'<p class="empty">Aucun mot trouvé.</p>';
- $('speechWordList').innerHTML=roVocabulary.slice(0,8).map(w=>`<button class="word-chip" onclick="speakRomanian('${w[0].replace(/'/g,"\\'")}')"><strong>${esc(w[0])}</strong><span>🔊</span></button>`).join('');
-}
-function renderRomanianExercises(){
- ensureDailyRomanianExercises();
- const lp=data.languagePractice,done=lp.completed.length,pending=lp.pending;
- $('roDone').textContent=done;$('roPending').textContent=pending.length;
- $('exerciseProgressText').textContent=`${done} exercice(s) terminé(s) au total · ${pending.length} en attente`;
- $('exerciseProgressBar').style.width=(done+pending.length?Math.round(done/(done+pending.length)*100):0)+'%';
- $('exerciseLastFeedback').innerHTML=lp.lastFeedback?`<div class="exercise-feedback">${esc(lp.lastFeedback)}</div>`:'';
- $('romanianExercises').innerHTML=pending.length?pending.map((x,i)=>`<div class="exercise-card" id="exercise-${i}"><div class="small">${esc(x.category)} · ajouté le ${prettyDate(x.date)}</div><b>${i+1}. ${esc(x.question)}</b><div>${x.options.map((o,j)=>`<button class="exercise-choice" onclick="answerRomanianExercise('${x.id}',${j})">${esc(o)}</button>`).join('')}</div></div>`).join(''):'<div class="empty">Bravo ! Toutes tes missions sont terminées. Cinq nouveaux exercices seront ajoutés demain.</div>';
- $('roGrammarDone').textContent=Object.keys(data.courseProgress||{}).filter(k=>k.startsWith('romanian_')&&data.courseProgress[k]).length;
-}
-window.answerRomanianExercise=(id,choice)=>{
- const lp=data.languagePractice;const x=lp.pending.find(e=>e.id===id);if(!x)return;
- x.done=true;x.selected=choice;x.correct=choice===x.answer;
- lp.completed.push({id:x.id,date:x.date,question:x.question,correct:x.correct,selected:x.options[choice],answer:x.options[x.answer]});
- lp.pending=lp.pending.filter(e=>e.id!==id);
- lp.lastFeedback=(x.correct?'Bonne réponse ! ':'Pas tout à fait. ')+x.explanation;
- localStorage.setItem(key,JSON.stringify(data));renderRomanianExercises();
-};
-function initRomanianTabs(){
- document.querySelectorAll('[data-langtab]').forEach(b=>b.addEventListener('click',()=>{
-  document.querySelectorAll('[data-langtab]').forEach(x=>x.classList.toggle('active',x===b));
-  document.querySelectorAll('.lang-panel').forEach(x=>x.classList.toggle('active',x.id==='lang-'+b.dataset.langtab));
- }));
- $('vocabSearch')?.addEventListener('input',renderRomanianVocabulary);
-}
-let currentSpeechIndex=0;
-function setSpeechPhrase(){ $('speechTarget').textContent=roSpeechPhrases[currentSpeechIndex%roSpeechPhrases.length];$('speechScore').innerHTML='';$('speechStatus').textContent='Appuie sur « Écouter », puis répète la phrase au microphone.'}
-function compareSpeech(target,spoken){
- const clean=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^\p{L}\s]/gu,'').trim().replace(/\s+/g,' ');
- const a=clean(target),b=clean(spoken);if(!a||!b)return 0;
- const rows=Array.from({length:a.length+1},(_,i)=>i),prev=rows.slice();
- let dp=Array.from({length:a.length+1},()=>Array(b.length+1).fill(0));
- for(let i=0;i<=a.length;i++)dp[i][0]=i;for(let j=0;j<=b.length;j++)dp[0][j]=j;
- for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++)dp[i][j]=Math.min(dp[i-1][j]+1,dp[i][j-1]+1,dp[i-1][j-1]+(a[i-1]===b[j-1]?0:1));
- return Math.max(0,Math.round((1-dp[a.length][b.length]/Math.max(a.length,b.length))*100));
-}
-function startRomanianRecognition(){
- const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
- if(!SR){$('speechStatus').textContent='La reconnaissance vocale n’est pas disponible dans ce navigateur. Tu peux tout de même écouter les phrases.';return}
- const rec=new SR();rec.lang='ro-RO';rec.interimResults=false;rec.maxAlternatives=1;
- $('speechStatus').textContent='Je t’écoute… parle clairement.';
- rec.onresult=e=>{const spoken=e.results[0][0].transcript,score=compareSpeech($('speechTarget').textContent,spoken);$('speechStatus').textContent='Phrase reconnue : « '+spoken+' »';$('speechScore').innerHTML=`<div class="exercise-feedback"><b>Correspondance : ${score}/100</b><br>Cette note compare les mots reconnus à la phrase cible. Elle ne mesure pas exactement ton accent ni tous les sons.</div>`};
- rec.onerror=e=>{$('speechStatus').textContent='Microphone ou reconnaissance indisponible ('+e.error+'). Vérifie les autorisations du navigateur.'};
- rec.start();
-}
-function initSpeech(){
- $('playSpeech').onclick=()=>speakRomanian($('speechTarget').textContent);
- $('recordSpeech').onclick=startRomanianRecognition;
- $('nextSpeech').onclick=()=>{currentSpeechIndex++;setSpeechPhrase()};
- setSpeechPhrase();
-}
-function renderLanguages(){renderRomanianGrammar();renderRomanianVocabulary();renderRomanianExercises()}
-function applyTheme(theme){
- data.settings=data.settings||{};data.settings.theme=theme;
- const actual=theme==='system'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):theme;
- document.documentElement.dataset.theme=actual;
- const toggle=$('themeToggle');if(toggle){toggle.textContent=actual==='dark'?'☀':'☾';toggle.title='Thème '+(actual==='dark'?'sombre':'clair')}
- document.querySelectorAll('[data-theme-choice]').forEach(b=>b.classList.toggle('active',b.dataset.themeChoice===theme));
- const status=$('themeStatus');if(status)status.textContent='Thème actuel : '+(theme==='system'?'automatique':theme==='dark'?'sombre':'clair')+'.';
- localStorage.setItem(key,JSON.stringify(data));
-}
-function initTheme(){
- const theme=data.settings.theme||'system';applyTheme(theme);
- document.querySelectorAll('[data-theme-choice]').forEach(b=>b.addEventListener('click',()=>applyTheme(b.dataset.themeChoice)));
- $('themeToggle').onclick=()=>applyTheme(document.documentElement.dataset.theme==='dark'?'light':'dark');
- if(window.matchMedia){matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change',()=>{if(data.settings.theme==='system')applyTheme('system')})}
-}
-
 function renderLearning(){
  let total=0,done=0;
  const renderGroup=(arr)=>arr.map(([id,title,desc,lvls])=>{
@@ -472,7 +236,6 @@ $('importFile').onchange=async e=>{let f=e.target.files[0];if(!f)return;try{let 
 $('saveReminder').onclick=async()=>{data.settings.reminder=$('reminderTime').value||'20:30';data.settings.enabled=$('reminderEnabled').checked;if(data.settings.enabled&&'Notification'in window&&Notification.permission==='default'){try{await Notification.requestPermission()}catch(e){}}save();alert('Réglage enregistré. Le rappel fonctionne uniquement tant que la page Izis reste ouverte.')};
 let lastReminder='';setInterval(()=>{if(!data.settings.enabled)return;let now=new Date(),hm=now.toTimeString().slice(0,5),stamp=dateKey()+' '+hm;if(hm===data.settings.reminder&&lastReminder!==stamp){lastReminder=stamp;if('Notification'in window&&Notification.permission==='granted')new Notification('Izis — Ton bilan du jour',{body:'Prends quelques minutes pour faire le point sur ta journée.'});else alert('Izis : c’est le moment de faire ton bilan quotidien.')}},20000);
 
-initRomanianTabs();initSpeech();initTheme();
 render();
 </script>
 </body></html>
